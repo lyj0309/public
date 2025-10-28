@@ -1,0 +1,1 @@
+curl -L https://fakev.cn/gh/https://raw.githubusercontent.com/nezhahq/scripts/main/agent/install.sh -o agent.sh && chmod +x agent.sh && env NZ_SERVER=status.fakev.cn:443 NZ_TLS=true NZ_CLIENT_SECRET=z9fh2pQHrH1ihyprrXADwZOIMVuMVSQm ./agent.sh
